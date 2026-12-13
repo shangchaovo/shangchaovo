@@ -1,70 +1,165 @@
-# Chase Xie
+<a href="https://chaestblog.pages.dev/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Chase Xie · Studio Desk" src="./assets/hero-light.svg" width="100%" />
+  </picture>
+</a>
 
-个人项目展示博客 [chaestblog.pages.dev](https://chaestblog.pages.dev/) 
+<p align="center">
+  <samp>
+    <a href="https://chaestblog.pages.dev/">chaestblog.pages.dev</a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://x.com/johny_xie">X @johny_xie</a>
+    &nbsp;&middot;&nbsp;
+    <a href="mailto:shangchaoxie888@gmail.com">Email</a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://buymeacoffee.com/chasetse">Buy Me a Coffee</a>
+  </samp>
+</p>
 
-平时主要看BigA，Crypto，Option（studying），US stock，HK stock
+### Selected Works · 旗舰作品
 
-[X @johny_xie](https://x.com/johny_xie) · [邮箱](mailto:shangchaoxie888@gmail.com) · [Buy Me a Coffee](https://buymeacoffee.com/chasetse)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <a href="https://wordpaper.pages.dev/">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="./assets/shots/wordpaper-dark.webp" />
+            <source media="(prefers-color-scheme: light)" srcset="./assets/shots/wordpaper-light.webp" />
+            <img src="./assets/shots/wordpaper-light.webp" alt="WordPaper macOS 动态单词壁纸与三频道工作台" width="100%" />
+          </picture>
+        </a>
+      </p>
+      <p>
+        <b>WordPaper</b> <code>v2.7</code><br />
+        单词、双语小说与 Apple 播客逐词字幕直接铺进 macOS 动态桌面；自带像素派大星盲答与 <code>ShazamKit</code> 广告对齐，漏背只退一轮。
+      </p>
+      <p>
+        <a href="https://wordpaper.pages.dev/"><b>Live ↗</b></a> &middot; <a href="https://github.com/shangchaovo/wordpaper">Repo</a> &middot; <a href="https://github.com/shangchaovo/wordpaper/releases/latest">DMG</a><br />
+        <sup><code>macOS Swift</code> &middot; <code>Node 24</code> &middot; <code>ShazamKit</code></sup>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <a href="https://github.com/shangchaovo/chartbridge">
+          <img src="./assets/shots/chartbridge.webp" alt="ChartBridge 图桥 本地交易研究与 MCP 工作台" width="100%" />
+        </a>
+      </p>
+      <p>
+        <b>ChartBridge · 图桥</b> <code>v0.4</code><br />
+        本地交易研究工作台，让人和 AI Agent 共看同一张图：37 种绘图、仓位测算与 Pine 基础回测，通过 MCP 直接读写上下文。
+      </p>
+      <p>
+        <a href="https://github.com/shangchaovo/chartbridge"><b>Repo ↗</b></a> &middot; <sub>Local-first + MCP</sub><br />
+        <sup><code>Node.js</code> &middot; <code>KLineCharts</code> &middot; <code>PineTS</code> &middot; <code>MCP</code></sup>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <a href="https://crypto-funding-arbitrage.pages.dev/">
+          <img src="./assets/shots/terminal.webp" alt="加密终端 资金费率套利与期权墙" width="100%" />
+        </a>
+      </p>
+      <p>
+        <b>加密终端 · Crypto Terminal</b><br />
+        6 所约 3000 个永续资金费率、Meme 异动、清算热图与 BTC/ETH 期权墙塞进一页；超时标陈旧，不用假数填空，零构建直连公开接口。
+      </p>
+      <p>
+        <a href="https://crypto-funding-arbitrage.pages.dev/"><b>Live ↗</b></a> &middot; <a href="https://github.com/shangchaovo/crypto-funding-arbitrage">Repo</a><br />
+        <sup><code>Zero-build ESM</code> &middot; <code>Cloudflare Pages</code> &middot; <code>OKX / Deribit</code></sup>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <a href="https://fresearch.cc.cd/">
+          <img src="./assets/shots/research.webp" alt="FResearch 外资投行评级与目标价追踪" width="100%" />
+        </a>
+      </p>
+      <p>
+        <b>FResearch · 外资研报</b><br />
+        归并 UBS、Citi、摩根士丹利、摩根大通对 30 只 AI 算力与 HBM 标的评级——有交叉证据的目标价才进卡片，追踪 1/5/20 日相对 SPY 表现。
+      </p>
+      <p>
+        <a href="https://fresearch.cc.cd/"><b>Live ↗</b></a> &middot; <a href="https://github.com/shangchaovo/ib-research">Repo</a><br />
+        <sup><code>Python</code> &middot; <code>Flask</code> &middot; <code>Workers Assets</code></sup>
+      </p>
+    </td>
+  </tr>
+</table>
 
----
+### Ecosystem · 工具与线上市场台
 
-## 加密终端
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>开源工具 · Open-Source</b><br /><img src="./assets/spacer.svg" alt="" width="420" height="1" />
+      <p>
+        <a href="https://rail-same-train-pages.pages.dev/"><b>同车余票 ↗</b></a> &middot; <a href="https://github.com/shangchaovo/rail-ticket-assistant">Repo</a><br />
+        <sub>直达、同车分段与换车比价，带 AI 查票和 Chrome / Edge 侧边栏。</sub>
+      </p>
+      <p>
+        <a href="https://resume-5lv.pages.dev/"><b>简历工坊 ↗</b></a> &middot; <a href="https://github.com/shangchaovo/resume-site">Repo</a><br />
+        <sub>左填右看 A4，标空心句与 JD 缺词，导出矢量 PDF，数据留本地。</sub>
+      </p>
+      <p>
+        <a href="https://chaestblog.pages.dev/"><b>chaestblog ↗</b></a> &middot; <a href="https://github.com/shangchaovo/chaestblog">Repo</a><br />
+        <sub>个人作品桌与观点站，卡片真实探活，支持 <code>⌘K</code> 与站点助理。</sub>
+      </p>
+      <p>
+        <a href="https://github.com/shangchaovo/eastmoney-mac-import"><b>eastmoney-mac-import ↗</b></a><br />
+        <sub>零依赖 Python，把 A 股代码清单导入 Mac 东方财富云端自选。</sub>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <b>线上市场台 · Live Desk</b> <sub>未开源</sub><br /><img src="./assets/spacer.svg" alt="" width="420" height="1" />
+      <p>
+        <a href="https://predict-pulse.signal-harbor.workers.dev/?view=sentiment"><b>Predict Pulse ↗</b></a><br />
+        <sub>预测市场盘口、聪明钱持仓与带来源权重的情绪，可回溯原文。</sub>
+      </p>
+      <p>
+        <a href="https://signal-harbor-terminal.signal-harbor.workers.dev/#overview"><b>Signal Harbor ↗</b></a><br />
+        <sub>美股 AI / 半导体新闻情绪、分析师观点与 OCC 官方期权墙。</sub>
+      </p>
+      <p>
+        <a href="https://dailytrade.cc.cd/"><b>交易每日报告 ↗</b></a><br />
+        <sub>开盘前把 A 股扫描、外资研报、美股与宏观拼成一张日报。</sub>
+      </p>
+      <p>
+        <b>更多公网站点</b><br />
+        <sub>
+          <a href="https://axios-dashboard.pages.dev/">Axios 简报 ↗</a>
+          &nbsp;&middot;&nbsp;
+          <a href="https://quantse.pages.dev/">Quantse ↗</a>
+          &nbsp;&middot;&nbsp;
+          <a href="https://xuetang-hub.pages.dev/">入门学堂 ↗</a>
+        </sub>
+      </p>
+    </td>
+  </tr>
+</table>
 
-**线上：[crypto-funding-arbitrage.pages.dev](https://crypto-funding-arbitrage.pages.dev/)**  
-源码：[crypto-funding-arbitrage](https://github.com/shangchaovo/crypto-funding-arbitrage)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/craft-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/craft-light.svg" />
+    <img alt="Market Focus & Engineering Craft" src="./assets/craft-light.svg" width="100%" />
+  </picture>
+</p>
 
-看盘不想在五家交易所、DexScreener、期权网站之间来回切，就把常用的四块塞进一个页。
+<details>
+  <summary>Archive · 已并入加密终端的早期仓库</summary>
+  <ul>
+    <li><a href="https://github.com/shangchaovo/funding-dashboard">funding-dashboard</a> &rarr; <a href="https://crypto-funding-arbitrage.pages.dev/#/funding">资金费率</a>（旧空壳仅留档，看线上即可）</li>
+    <li><a href="https://github.com/shangchaovo/crypto-options-analyzer">crypto-options-analyzer</a> &rarr; <a href="https://crypto-funding-arbitrage.pages.dev/#/options">期权 Wall</a></li>
+  </ul>
+</details>
 
-- **资金费率**：Gate / MEXC / Bitget / OKX / Hyperliquid / dYdX 大概 3000 个永续，费率统一折成 8 小时，方便横着比。可以筛「现货能买、再空永续收资金费」的正向机会，也可以找同一币种的跨所费率差。超过 15 分钟的数据会标陈旧，不用假数填空。
-- **Meme 异动**：盯 Solana / Base / BSC / ETH 上量能刚起来、池子还新的标的。合约没检完的只标「检测中」，不会假装安全。
-- **清算热图**：按 OKX 持仓、杠杆分层和入场分布，估 BTC / ETH / SOL 等在哪些价位爆仓会堆在一起。
-- **期权 Wall**：BTC / ETH 的 Call、Put 持仓墙、Max Pain、PCR、25Δ 偏度。Deribit 优先，被限流时退到 OKX。
-
-没有框架，也没有打包。浏览器直连公开接口，国内走 Cloudflare 上的代理。
-
-## 外资研报 · FResearch
-
-**线上：[fresearch.cc.cd](https://fresearch.cc.cd/)**  
-源码：[ib-research](https://github.com/shangchaovo/ib-research)
-
-不想为了 NVDA、TSM、ASML 去翻六七个新闻源，就把 UBS、Citi、MORGAN STANLEY、JP MORGAN这些机构的评级变动和目标价收到一起。公开标题和摘要会按股票、按机构归并；有交叉证据的目标价才进卡片，LLM 自己抽出来的数字不会单独当事实。
-
-观点发出去之后，会算 1 / 5 / 20 个交易日相对 SPY 走没走，用来判断市场当时有没有接这个方向。关注池是算力、HBM/存储、半导体设备、云和平台这几条线上大概 30 只。大约四小时抓一轮。
-
-## WordPaper
-
-**线上：[wordpaper.pages.dev](https://wordpaper.pages.dev/)**  
-源码：[wordpaper](https://github.com/shangchaovo/wordpaper)
-
-背单词老忘，就把当天要看的词做成壁纸。锁屏、桌面抬眼就能扫到。内置雅思、四六级、考研、JLPT 词库，也可以自己导入；复习按艾宾浩斯排。网页里能预览、导出 PNG，或者开 Live 模式一直转。
-
-Mac 上还有个可选的小伴侣，能直接把壁纸设到系统桌面。账号在服务器上，换电脑登录还能接着背。
-
-## 简历工坊
-
-**线上：[resume-5lv.pages.dev](https://resume-5lv.pages.dev/)**  
-源码：[resume-site](https://github.com/shangchaovo/resume-site)
-
-给校招用的简历页。打开就是编辑器：左边填经历，右边实时看到一张 A4。超出一页会画红线；「负责 / 参与」这种空心句会标出来；粘贴 JD 只告诉你哪些词盖到了、哪些还缺，不搞看不懂的 ATS 分数。
-
-导出走浏览器自己的「另存为 PDF」，字是矢量、能选中。不用注册，数据只在你浏览器里。清缓存会丢，重要的记得导出一份 JSON。
-
-## 个人页 · chaestblog
-
-**线上：[chaestblog.pages.dev](https://chaestblog.pages.dev/)**  
-源码：[chaestblog](https://github.com/shangchaovo/chaestblog)
-
-上面这些站、最近写的观点、正在盯的板块，都放在这一页。卡片上的「在线」会真的去探活，挂了能看出来。⌘K 可以搜，右下角可以留言。
-
-主页上还有几个没单独开源的：
-
-- [Predict Pulse](https://predict-pulse.signal-harbor.workers.dev/?view=sentiment) — 预测市场的盘口、聪明钱和带来源的情绪
-- [Signal Harbor](https://signal-harbor-terminal.signal-harbor.workers.dev/#overview) — 美股 AI / 半导体新闻、分析师观点、OCC 期权墙
-- [交易每日报告](https://dailytrade.cc.cd/) — 开盘前把 A 股扫描、外资研报、美股和宏观拼成一张日报
-
-## 早期仓库
-
-资金费率表和期权分析最早是两个分开的页，后来并进加密终端了。仓库还留着，打开这个空壳跑不起来，看线上即可：
-
-- [funding-dashboard](https://github.com/shangchaovo/funding-dashboard) → [资金费率](https://crypto-funding-arbitrage.pages.dev/#/funding)
-- [crypto-options-analyzer](https://github.com/shangchaovo/crypto-options-analyzer) → [期权 Wall](https://crypto-funding-arbitrage.pages.dev/#/options)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img alt="Crafted on macOS & Cloudflare Edge" src="./assets/footer-light.svg" width="100%" />
+</picture>
