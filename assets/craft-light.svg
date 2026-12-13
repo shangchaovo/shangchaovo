@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" role="img" aria-label="Market Focus and Engineering Craft">
+  <title>Market Focus &amp; Engineering Craft — @shangchaovo</title>
+  <defs>
+    <linearGradient id="tileGrad" x1="0%" y1="0%" x2="8%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#f4f6fa" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="tileRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="16%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="84%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="leftTileGlow" cx="12%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#238275" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#238275" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rightTileGlow" cx="88%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#2563dc" stop-opacity="0.065"/>
+      <stop offset="100%" stop-color="#2563dc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chipGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3f6fa"/>
+    </linearGradient>
+    <linearGradient id="chipRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="tileShadow" x="-6%" y="-14%" width="112%" height="144%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.074"/>
+    </filter>
+  </defs>
+
+  <style>
+    .tile-title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: -0.1px;
+      fill: #171717;
+    }
+    .tile-kicker {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.7px;
+      fill: #696969;
+    }
+    .tile-kicker-cn {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      font-size: 10.2px;
+      letter-spacing: 0.4px;
+    }
+    .pill-text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      fill: #3f4650;
+    }
+    @keyframes softPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    .dot-soft { animation: softPulse 3.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <g>
+    <rect x="24.0" y="8.0" width="418.0" height="104.0" rx="16.0"
+          fill="url(#tileGrad)" stroke="#dbe2ec" stroke-width="1" filter="url(#tileShadow)"/>
+    <rect x="24.0" y="8.0" width="418.0" height="104.0" rx="16.0" fill="url(#leftTileGlow)"/>
+    <rect x="25.0" y="9.0" width="416.0" height="102.0" rx="15.0"
+          fill="none" stroke="rgba(255,255,255,0.88)" stroke-width="1"/>
+    <line x1="40.0" y1="8.8" x2="426.0" y2="8.8"
+          stroke="url(#tileRim)" stroke-width="1.1" stroke-linecap="round"/>
+
+    <!-- Header -->
+    <g transform="translate(42.0, 23.5)">
+      <path d="M 1 11 L 4.5 7 L 7.2 8.8 L 11.5 3" fill="none" stroke="#238275" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="11.5" cy="3" r="1.6" fill="#238275" class="dot-soft"/>
+    </g>
+    <text x="61.0" y="34.5" class="tile-title">Market Focus</text>
+    <text x="424.0" y="34.0" text-anchor="end" class="tile-kicker">
+      <tspan fill="#238275">01</tspan><tspan dx="5">·</tspan><tspan dx="5" class="tile-kicker-cn">市场方向</tspan>
+    </text>
+    <line x1="42.0" y1="44.0" x2="424.0" y2="44.0"
+          stroke="rgba(15,23,42,0.085)" stroke-width="1"/>
+
+    <g transform="translate(328.0, 55.0)" opacity="0.22">
+    <line x1="-10" y1="44" x2="94" y2="44" stroke="rgba(15,23,42,0.085)" stroke-width="1"/>
+    <line x1="-10" y1="24" x2="94" y2="24" stroke="rgba(15,23,42,0.085)" stroke-width="1" stroke-dasharray="2 3"/>
+    <path d="M 0 36 C 20 30, 44 26, 64 20 S 74 15, 80 12" fill="none" stroke="#238275" stroke-width="1.2" stroke-linecap="round" opacity="0.8"/>
+    <line x1="0" y1="26" x2="0" y2="45" stroke="#b45661" stroke-width="1.1" stroke-linecap="round"/>
+    <rect x="-3.2" y="30" width="6.4" height="11" rx="1.8" fill="#b45661"/>
+    <line x1="16" y1="20" x2="16" y2="41" stroke="#238275" stroke-width="1.1" stroke-linecap="round"/>
+    <rect x="12.8" y="25" width="6.4" height="12" rx="1.8" fill="#238275"/>
+    <line x1="32" y1="16" x2="32" y2="36" stroke="#2563dc" stroke-width="1.1" stroke-linecap="round"/>
+    <rect x="28.8" y="22" width="6.4" height="10" rx="1.8" fill="#2563dc"/>
+    <line x1="48" y1="22" x2="48" y2="39" stroke="#a97a2f" stroke-width="1.1" stroke-linecap="round"/>
+    <rect x="44.8" y="26" width="6.4" height="9" rx="1.8" fill="#a97a2f"/>
+    <line x1="64" y1="11" x2="64" y2="33" stroke="#238275" stroke-width="1.1" stroke-linecap="round"/>
+    <rect x="60.8" y="16" width="6.4" height="13" rx="1.8" fill="#238275"/>
+    <line x1="80" y1="6" x2="80" y2="26" stroke="#238275" stroke-width="1.1" stroke-linecap="round"/>
+    <rect x="76.8" y="11" width="6.4" height="12" rx="1.8" fill="#238275"/>
+    </g>
+
+    <!-- Chips -->
+    <g><rect x="42.0" y="52.5" width="56.0" height="22.5" rx="11.2" fill="url(#chipGrad)" stroke="#dae1eb" stroke-width="1"/><line x1="53.2" y1="53.3" x2="86.8" y2="53.3" stroke="url(#chipRim)" stroke-width="1" stroke-linecap="round"/><circle cx="54.5" cy="63.8" r="2.6" fill="#238275"/><text x="63.5" y="67.6" class="pill-text">A股</text></g>
+    <g><rect x="106.0" y="52.5" width="142.0" height="22.5" rx="11.2" fill="url(#chipGrad)" stroke="#dae1eb" stroke-width="1"/><line x1="117.2" y1="53.3" x2="236.8" y2="53.3" stroke="url(#chipRim)" stroke-width="1" stroke-linecap="round"/><circle cx="118.5" cy="63.8" r="2.6" fill="#2563dc"/><text x="127.5" y="67.6" class="pill-text">美港股 AI 算力/HBM</text></g>
+    <g><rect x="42.0" y="81.5" width="116.0" height="22.5" rx="11.2" fill="url(#chipGrad)" stroke="#dae1eb" stroke-width="1"/><line x1="53.2" y1="82.3" x2="146.8" y2="82.3" stroke="url(#chipRim)" stroke-width="1" stroke-linecap="round"/><circle cx="54.5" cy="92.8" r="2.6" fill="#a97a2f"/><text x="63.5" y="96.6" class="pill-text">加密永续与期权</text></g>
+    <g><rect x="166.0" y="81.5" width="82.0" height="22.5" rx="11.2" fill="url(#chipGrad)" stroke="#dae1eb" stroke-width="1"/><line x1="177.2" y1="82.3" x2="236.8" y2="82.3" stroke="url(#chipRim)" stroke-width="1" stroke-linecap="round"/><circle cx="178.5" cy="92.8" r="2.6" fill="#b45661"/><text x="187.5" y="96.6" class="pill-text">预测市场</text></g>
+  </g>
+  <g>
+    <rect x="458.0" y="8.0" width="418.0" height="104.0" rx="16.0"
+          fill="url(#tileGrad)" stroke="#dbe2ec" stroke-width="1" filter="url(#tileShadow)"/>
+    <rect x="458.0" y="8.0" width="418.0" height="104.0" rx="16.0" fill="url(#rightTileGlow)"/>
+    <rect x="459.0" y="9.0" width="416.0" height="102.0" rx="15.0"
+          fill="none" stroke="rgba(255,255,255,0.88)" stroke-width="1"/>
+    <line x1="474.0" y1="8.8" x2="860.0" y2="8.8"
+          stroke="url(#tileRim)" stroke-width="1.1" stroke-linecap="round"/>
+
+    <!-- Header -->
+    <g transform="translate(476.0, 23.5)">
+      <path d="M 4 3.2 L 1 6.5 L 4 9.8 M 8.5 3.2 L 11.5 6.5 L 8.5 9.8" fill="none" stroke="#2563dc" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="495.0" y="34.5" class="tile-title">Engineering Craft</text>
+    <text x="858.0" y="34.0" text-anchor="end" class="tile-kicker">
+      <tspan fill="#2563dc">02</tspan><tspan dx="5">·</tspan><tspan dx="5" class="tile-kicker-cn">技术栈</tspan>
+    </text>
+    <line x1="476.0" y1="44.0" x2="858.0" y2="44.0"
+          stroke="rgba(15,23,42,0.085)" stroke-width="1"/>
+
+    
+
+    <!-- Chips -->
+    <g><rect x="476.0" y="52.5" width="150.0" height="22.5" rx="11.2" fill="url(#chipGrad)" stroke="#dae1eb" stroke-width="1"/><line x1="487.2" y1="53.3" x2="614.8" y2="53.3" stroke="url(#chipRim)" stroke-width="1" stroke-linecap="round"/><circle cx="488.5" cy="63.8" r="2.6" fill="#2563dc"/><text x="497.5" y="67.6" class="pill-text">Zero-build Vanilla JS</text></g>
+    <g><rect x="634.0" y="52.5" width="178.0" height="22.5" rx="11.2" fill="url(#chipGrad)" stroke="#dae1eb" stroke-width="1"/><line x1="645.2" y1="53.3" x2="800.8" y2="53.3" stroke="url(#chipRim)" stroke-width="1" stroke-linecap="round"/><circle cx="646.5" cy="63.8" r="2.6" fill="#238275"/><text x="655.5" y="67.6" class="pill-text">Cloudflare Pages/Workers</text></g>
+    <g><rect x="476.0" y="81.5" width="144.0" height="22.5" rx="11.2" fill="url(#chipGrad)" stroke="#dae1eb" stroke-width="1"/><line x1="487.2" y1="82.3" x2="608.8" y2="82.3" stroke="url(#chipRim)" stroke-width="1" stroke-linecap="round"/><circle cx="488.5" cy="92.8" r="2.6" fill="#a97a2f"/><text x="497.5" y="96.6" class="pill-text">macOS Swift/Cocoa</text></g>
+    <g><rect x="628.0" y="81.5" width="74.0" height="22.5" rx="11.2" fill="url(#chipGrad)" stroke="#dae1eb" stroke-width="1"/><line x1="639.2" y1="82.3" x2="690.8" y2="82.3" stroke="url(#chipRim)" stroke-width="1" stroke-linecap="round"/><circle cx="640.5" cy="92.8" r="2.6" fill="#b45661"/><text x="649.5" y="96.6" class="pill-text">Python</text></g>
+    <g><rect x="710.0" y="81.5" width="102.0" height="22.5" rx="11.2" fill="url(#chipGrad)" stroke="#dae1eb" stroke-width="1"/><line x1="721.2" y1="82.3" x2="800.8" y2="82.3" stroke="url(#chipRim)" stroke-width="1" stroke-linecap="round"/><circle cx="722.5" cy="92.8" r="2.6" fill="#2563dc"/><text x="731.5" y="96.6" class="pill-text">MCP Agents</text></g>
+  </g>
+</svg>
